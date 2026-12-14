@@ -1,4 +1,4 @@
-Copyright (C) 2026 Carlos Eduardo Acevedo Rodrigues
+Copyright (C) 2026 Carlos Eduardo Acevedo Rodriguez
 
 # Verdade Jurídica
 
@@ -42,7 +42,7 @@ Não é aconselhamento jurídico. O código confere se o que foi dito **está no
 ---
 Parte do ecossistema [TPL](https://github.com/Eduardo77117711/-tpl-).
 
-Criado por Carlos Eduardo Acevedo Rodrigues. Copyright (C) 2026 Carlos Eduardo Acevedo Rodrigues.
+Criado por Carlos Eduardo Acevedo Rodriguez. Copyright (C) 2026 Carlos Eduardo Acevedo Rodriguez.
 Licenciado sob a [GNU AGPL-3.0](LICENSE): livre para usar, estudar, modificar e redistribuir. Toda versão derivada, inclusive a oferecida como serviço pela internet, continua livre sob a mesma licença e deve manter esta atribuição e o arquivo [NOTICE](NOTICE).
 
 O app abre direto pelo link: https://eduardo77117711.github.io/verdade-juridica/
