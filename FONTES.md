@@ -35,6 +35,10 @@ As frases e obras dos cientistas pertencem a cada autor, citado com obra e ano.
 
 **Declaração TPL de Uso:** nunca para guerra, dano ao ser humano ou destruição mútua assegurada; ferramenta baseada no amor, na vida, na paz e no aproveitamento humano, para a evolução humana.
 
+Conferência das fontes: 23/12/2026 (lei “nada sem fonte”). Teste do juiz por código (`node verificador.test.js index.html`): 8/8.
+
+Modelos de linguagem podem errar, mas que a pergunta seja o caminho da sua resposta.
+
 ---
 
 O que permanece quando tudo muda.
