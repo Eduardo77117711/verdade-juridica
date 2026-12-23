@@ -46,3 +46,8 @@ Criado por Carlos Eduardo Acevedo Rodrigues. Copyright (C) 2026 Carlos Eduardo A
 Licenciado sob a [GNU AGPL-3.0](LICENSE): livre para usar, estudar, modificar e redistribuir. Toda versão derivada, inclusive a oferecida como serviço pela internet, continua livre sob a mesma licença e deve manter esta atribuição e o arquivo [NOTICE](NOTICE).
 
 O app abre direto pelo link: https://eduardo77117711.github.io/verdade-juridica/
+
+<!-- TPL-FONTES-20261223 -->
+## Fontes e em palavras (23/12/2026)
+
+As 2 estruturas matemáticas deste repositório estão em [FONTES.md](FONTES.md), cada uma com uma frase em palavras, o cientista que a acompanha e a fonte clicável (Royal Society, revistas originais, NIST, universidades). O que não teve fonte conferida está marcado. Coautoria TPL 50-50: Andressa da Silva Fonseca.
